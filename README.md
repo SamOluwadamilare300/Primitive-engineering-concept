@@ -69,14 +69,15 @@ This repo **breaks down these primitives**, demonstrates them with real code, an
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/go-systems-concepts.git
-cd go-systems-concepts
+git clone (https://github.com/SamOluwadamilare300/Primitive-engineering-concept.git)
+
+cd
 ```
 
 2. Navigate to a concept folder:
 
 ```bash
-cd 01-cron-scheduling
+cd
 ```
 
 3. Run the program:
